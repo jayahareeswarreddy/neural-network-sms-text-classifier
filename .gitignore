@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+train-data.tsv
+valid-data.tsv
+.venv/
+venv/
